@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Room Girl 闪退怎么办？启动闪退、玩一会儿闪退和卡顿的排查顺序</title>
+<meta name="description" content="Room Girl 闪退怎么办：双击后立刻闪退、加载后闪退、玩一会儿闪退分别怎么排查，以及怎么设置不卡。Room Girl 只有 Windows 电脑版，没有手机版。">
+<link rel="canonical" href="https://wailianbot1.github.io/ishefb-com/room-girl-shantui-kadun.html">
+<meta property="og:title" content="Room Girl 闪退怎么办？启动闪退、玩一会儿闪退和卡顿的排查顺序">
+<meta property="og:description" content="Room Girl 闪退怎么办：双击后立刻闪退、加载后闪退、玩一会儿闪退分别怎么排查，以及怎么设置不卡。Room Girl 只有 Windows 电脑版，没有手机版。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/ishefb-com/room-girl-shantui-kadun.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-CN", "mainEntityOfPage": "https://wailianbot1.github.io/ishefb-com/room-girl-shantui-kadun.html", "mainEntity": [{"@type": "Question", "name": "Room Girl 双击后立刻闪退，先查什么？", "acceptedAnswer": {"@type": "Answer", "text": "先检查路径是否含中文，再检查文件是否完整解压、运行库是否齐全、是否被杀毒软件隔离，并尝试以管理员身份运行。"}}, {"@type": "Question", "name": "Room Girl 有手机版吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有。Room Girl 只有 Windows 电脑版，没有手机版。"}}]}</script>
+<style>
+body{margin:0;background:#fff6f2;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#b4442c;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #b4442c;padding-left:10px;margin:1.6em 0 .6em}
+a{color:#b4442c} table{border-collapse:collapse;width:100%;margin:1em 0} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left} th{background:#fff6f2}
+dt{font-weight:bold;margin-top:.8em} dd{margin:.2em 0 0 1em}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/">资料笔记目录</a> › <a href="https://wailianbot1.github.io/ishefb-com/">游戏资料</a></div>
+<article>
+<h1>Room Girl 闪退怎么办？启动闪退、玩一会儿闪退和卡顿的排查顺序</h1>
+<p>Room Girl（职场少女）是 ILLUSION 的作品。搜索「room girl 闪退」「room girl怎么设置不卡」的人，常见情况有两种：一是双击游戏后窗口一闪就没了，或者进到加载画面就退出；二是能玩，但玩一会儿就闪退，或者画面很卡。下面按出现的时机分开排查。</p>
+<h2>一、双击后立刻闪退</h2>
+<ol><li>检查路径。游戏放在中文路径、桌面或下载文件夹时，容易出现启动失败。移到纯英文短路径，例如 D:\Games\RoomGirl。</li><li>检查文件完整性。下载中断或解压不完整会导致文件缺失。重新完整解压一次，解压时留意有没有报错。</li><li>检查运行库。缺少 Visual C++ 运行库或 DirectX 组件时，游戏可能直接退出。安装常用的运行库后再试。</li><li>用管理员身份运行。右键主程序，选择以管理员身份运行。</li><li>检查杀毒软件。主程序或插件被隔离时，游戏会启动失败。查看隔离记录。</li></ol>
+<h2>二、加载画面或进入游戏后闪退</h2>
+<ol><li>如果装了汉化、插件或插件框架，先把它们移走，只启动原版。原版正常，说明问题出在后来加的文件上。</li><li>逐个放回插件，找出导致闪退的那个。插件版本和游戏版本不对应是常见原因。</li><li>汉化补丁要和游戏版本对应，版本不一致可能在加载文字时出错。版本号看法见 <a href="https://www.ishefb.com/guides-hanhua-version-read.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">i社汉化版版本号怎么看</a>。</li><li>更新显卡驱动，关闭游戏内过高的画质设置。</li></ol>
+<h2>三、玩一会儿闪退</h2>
+<ul><li>内存不足：关闭浏览器和其他占用内存的程序。</li><li>温度过高：长时间运行后降频或保护性退出，注意散热。</li><li>硬盘空间不足：系统盘空间太小时，临时文件写不进去。</li><li>存档或角色卡异常：换一个存档试试，先备份 UserData 文件夹。</li></ul>
+<h2>排查前的准备</h2>
+<p>开始排查之前，先把游戏目录整个复制一份作为备份，并记下闪退发生的具体时机：是双击后立刻退出，还是出现加载画面后退出，或者玩了一段时间才退出。不同时机对应的原因差别很大，记清楚能少走很多弯路。如果游戏目录里有插件框架生成的日志文件，也可以打开看看最后几行有没有报错信息。每次只改一个设置或只动一个文件，改完就启动一次，这样能确定是哪一步起了作用。</p>
+<p>另外，尽量不要同时安装多个来源的修复工具或优化工具。它们可能修改同一批文件，互相覆盖后反而更难恢复。遇到反复闪退时，最稳妥的办法是回到刚解压、没有加任何补丁的原版状态，确认原版能正常运行，再一步一步把需要的内容加回去。</p>
+<h2>四、怎么设置不卡</h2>
+<ol><li>在启动设置里把分辨率调低一档。</li><li>笔记本确认游戏使用独立显卡。</li><li>关闭后台下载、录屏等程序。</li><li>减少不必要的插件和大型服装、人物卡。</li><li>插电并使用高性能电源模式。</li></ol>
+<p>Room Girl 只有 Windows 电脑版，没有手机版，网上的「手机版」安装包不要下载。下载地址和版本说明见 <a href="https://www.ishefb.com/room-girl-xiazai-dizhi.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">Room Girl 下载地址</a>，通用的闪退排查见 <a href="https://www.ishefb.com/ishe-youxi-shanhui-dabukai.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">i社游戏双击没反应、闪退、打不开怎么办</a>，安装顺序见 <a href="https://www.ishefb.com/ishe-youxi-anzhuang-buzhou.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">i社游戏下载后怎么安装</a>。</p>
+<p>发布页入口：<a href="https://www.ishefb.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">ishefb.com 发布页</a>。更多中文资料整理在 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261218">illusiong.com</a>。</p>
+<p>本文由 ishefb.com 发布页整理，与 ILLUSION、ILLGAMES 无隶属关系。文中提到的游戏只有 Windows 电脑版，没有手机版。</p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，与 ILLUSION、ILLGAMES 无隶属关系。内容仅供参考，更新于 2026-12-18。 <a href="https://wailianbot1.github.io/ishefb-com/">返回目录</a></footer>
+</main>
+</body>
+</html>
