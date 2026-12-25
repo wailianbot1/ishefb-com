@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>i社游戏Mod与插件安装顺序、BepInEx冲突及服装卡缺失一次理清</title>
+<meta name="description" content="梳理甜心选择2、AI少女与HoneyCome安装 zipmod、BepInEx 插件的正确顺序，解决重复模组冲突、服装卡缺件与启动报错，附安全备份清单。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://wailianbot1.github.io/ishefb-com/ishe-mod-fuzhuangka-chongtu-paicha.html">
+<style>body{max-width:780px;margin:2rem auto;padding:0 1rem;font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1f2937}h1{font-size:1.6rem;line-height:1.4}h2{font-size:1.2rem;margin-top:1.8rem;border-left:4px solid #2563eb;padding-left:.6rem}ul{padding-left:1.3rem}li{margin:.4rem 0}footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:.9rem;color:#4b5563}</style>
+</head>
+<body>
+<article>
+<h1>i社游戏Mod与插件安装顺序、BepInEx冲突及服装卡缺失一次理清</h1>
+<p>梳理甜心选择2、AI少女与HoneyCome安装 zipmod、BepInEx 插件的正确顺序，解决重复模组冲突、服装卡缺件与启动报错，附安全备份清单。</p>
+<h2>一、理清两类扩展文件：zipmod 与 BepInEx 插件</h2><p>玩甜心选择2（Honey Select 2）、AI少女、Room Girl 或 HoneyCome 等 Windows 电脑端作品时，几乎所有进阶玩法都离不开两类扩展文件：一类是后缀为 zipmod 的模型贴图包，负责提供新发型、新服装、新饰品和场景道具，统一存放在游戏根目录的 mods 文件夹中；另一类是后缀为 dll 的功能插件，存放在 BepInEx/plugins 目录下，负责汉化界面、扩展捏人滑块、材质编辑、骨骼微调以及工作室增强工具。</p><p>不少新手装完资源后发现游戏报错、进不去界面或卡片缺件，根源往往是把这两类文件放混了位置，或者直接把未解压的整包压缩文件丢进 mods 目录，导致加载器根本无法识别内部结构。还有一部分玩家习惯把整套整合包里的补丁直接解压到系统桌面，再零散拷贝一部分文件进目录，结果漏掉了关键的配置文件与前置运行库，最终引发莫名闪退。</p><h2>二、规范安装顺序与目录核对方法</h2><p>第一步是先确认基础本体能够正常启动、进入主菜单并保存人物卡，再开始叠加扩展内容。如果本体阶段就已经闪退或白屏，应当先排查系统运行库、中文路径和显卡驱动，而不是继续往里塞新插件。</p><p>第二步是安装或核对 BepInEx 框架与核心依赖插件。切记不要把不同整合版里的 BepInEx 文件夹直接覆盖合并，那样极易留下两个版本的同名或改名 dll，引发加载冲突。更新单个功能插件时，先删除旧版 dll 再放入新版文件，是最稳妥的做法。</p><p>第三步是按需放入 zipmod 资源包。可以在 mods 文件夹内建立清晰的子目录来分类存放服装、发型、头部贴图和道具，但要避免在多个子目录里重复放置同一个作者的不同版本文件，否则加载器在索引资源编号时会产生覆盖或报错。</p><h2>三、服装卡缺件、捏脸变形与启动慢的快速定位</h2><p>当你导入一张新的服装卡或捏脸卡后，如果发现界面弹出缺少某个模组编号的提示，可以直接打开游戏根目录下的 BepInEx/LogOutput.log 日志文件，搜索缺失提示或报错关键词，就能快速锁定究竟缺了哪一个 zipmod 或插件，不需要盲目重装整个几十 GB 的整合包。</p><p>如果发现加完新模组后游戏启动时间明显变长，或者进入捏人列表翻页卡顿，通常是因为 mods 文件夹体积过于庞大，加载器每次启动都要遍历校验上千个压缩包。定期清理长期不用的旧场景道具包，并把游戏放在固态硬盘的纯英文路径下，能显著改善加载流畅度。</p><h2>四、改动前的安全备份与回退底线</h2><p>每次准备大批量添加新 Mod、升级核心插件或测试陌生脚本前，务必先把 BepInEx/plugins、BepInEx/config 和 UserData 三个关键目录单独打包备份到其他磁盘分区。下载新扩展包时尽量通过长期维护的索引入口核对版本适配说明与文件体积，下完后先用系统安全中心完整扫描目录再解压。一旦加载后出现冲突、报错或存档读取异常，直接用备份目录覆盖还原，既能保住自己长期整理的角色卡与服装卡，也能大幅节省反复排错的时间。</p>
+<h2>相关链接</h2>
+<ul>
+<li><a href="https://www.ishefb.com/ishe-youxi-mod-anzhuang.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">i社游戏 Mod 与插件安装完整步骤（ishefb.com）</a></li>
+<li><a href="https://www.ishefb.com/ishe-fuzhuangka-fangnali.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">服装卡存放路径与缺件排查（ishefb.com）</a></li>
+<li><a href="https://www.ishefb.com/ishe-nieren-nielian-shuju.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">捏人保存与捏脸数据导入指南（ishefb.com）</a></li>
+<li><a href="https://www.ishefb.com/ishe-gongzuoshi-zenmewan.html?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">工作室入门与角色场景导入教程（ishefb.com）</a></li>
+<li><a href="https://www.ishefb.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">i社游戏发布页主导航（ishefb.com）</a></li>
+<li><a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ishefb-20261225">进入游戏资源主站（illusiong.com）</a></li>
+</ul>
+<footer><p>声明：相关作品仅支持 Windows PC 电脑端，无手机版、安卓版、iOS 版。本文为玩家整理的资料笔记，与 ILLUSION / ILLGAMES 无任何隶属或授权关系。</p></footer>
+</article>
+</body>
+</html>
